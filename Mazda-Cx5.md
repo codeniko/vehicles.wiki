@@ -1,0 +1,17 @@
+# Mazda CX5
+
+|   Date    | Mileage | Description |
+| :------- | :----- | :----- |
+|  |  | 50% Front window tints |
+| 2/18/2019 | 4978 | First service (oil change) |
+| 5/7/2019 | 7855 | Replaced upper door trim (scratches on delivery) |
+| 6/16/2019 | | Installed Android Auto |
+
+### Tires
+- Stock Toyo A36 (P225/55R19 99V M+S Steel belted radial)
+- Winter wheels P225/65R17, lower than 17" may cause issues and require spacers. Ex: 225/65R17 Bridgestone Blizzak DM-V2 Rims were $121 each, tires $124 each from tire rack.
+
+### Parts sellers
+[https://www.mazdaparts.org/](https://www.mazdaparts.org/)  
+[https://www.mazdaswag.com/](https://www.mazdaswag.com/)  
+[https://www.ebay.com/usr/mazdapartsmedcenter](https://www.ebay.com/usr/mazdapartsmedcenter)
