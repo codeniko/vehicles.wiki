@@ -2,10 +2,27 @@
 
 |   Date    | Mileage | Description |
 | :------- | :----- | :----- |
+| 9/2/2018 | | Purchased |
 |  |  | 50% Front window tints |
 | 2/18/2019 | 4978 | First service (oil change) |
 | 5/7/2019 | 7855 | Replaced upper door trim (scratches on delivery) |
 | 6/16/2019 | | Installed Android Auto |
+
+### Engine oil and filters
+Oil filter gasket part `9956-41-400`
+
+|   Filter  | Description |
+| :------------ | :----- |
+| PE01-14-302A (OEM) | Made in Japan with the best quality. Comes with greased O-ring type gasket、shrink wrapped seal on top preventing dust、and packaged in a sealed paper box. |
+| 1WPE-14-302 (OEM) | Made in Thailand. Smaller in outside diameter than PE01-14-302A. Comes with greased O-ring type gasket、shrink wrapped seal on top preventing dust、and packaged in a non-sealed paper box. |
+| PE01-14-302A-MV (OEM) | Made in Mexico. Comes with non-greased flat gasket、shrink wrapped seal on entire filter、and no paper box. |
+| Wix 57002 | Aftermarket custom made for mazda skyactiv engines, approved by Mazda | 
+| Stick with Mazda approved ones b/c these engines apparently need specific oil pressure. | 
+
+https://www.amazon.com/6PK-MAZDA-OEM-SKYACTIV-FILTERS/dp/B00C7X5LFM/ref=sr_1_3?ie=UTF8&qid=1539340709&sr=8-3&keywords=6PK+MAZDA+OEM+SKYACTIV+OIL+FILTERS+-+NEW  
+https://www.prioritymazdaparts.com/oem-parts/mazda-oil-filter-1wpe14302  
+https://www.mazdaparts.org/mazda-oil-filter-moly-oil.html?utm_source=googlepepla&utm_medium=adwords&id=18283950120&gclid=EAIaIQobChMIyf-YhqKn3wIVAtvACh1rOwSSEAQYASABEgJW9fD_BwE  
+
 
 ### Tires
 - Stock Toyo A36 (P225/55R19 99V M+S Steel belted radial)
