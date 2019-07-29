@@ -5,6 +5,11 @@
 | 7/20/2019 | | Wax |
 | 7/26/2019 | | Replaced side blinker markers |
 
+### Engine oil and filter
+- Oil OEM at 5w30, but for CA go for 5w40. Keep thicker for older engines to avoid burning off more oil which these cars tend to do.
+- Drain plug 17mm torqued at 25nm/18ftlb
+- Oil filter 36mm torqued at 25nm/18ftlb
+
 - coolant every 4 years
 - brake fluid every 2 years
 - ATF automatic transmission fluid needs to be professionally done
