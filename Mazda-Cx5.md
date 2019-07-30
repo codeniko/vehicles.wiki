@@ -7,6 +7,9 @@
 | 2/18/2019 | 4978 | First service (oil change) |
 | 5/7/2019 | 7855 | Replaced upper door trim (scratches on delivery) |
 | 6/16/2019 | | Installed Android Auto |
+| 7/29/2019 | 8737 | Wax |
+| 7/30/2019 | 8741 | Safety recall (PCM software update for rocker arm) |
+
 
 ### Engine oil and filters
 - 4.8 quarts 0w20 with moly 
