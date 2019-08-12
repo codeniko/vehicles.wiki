@@ -16,6 +16,8 @@
 | 6/9/2019 | 12520 | Upgraded horn to FIAMM |
 | 6/17/2019 | 12645 | Changed & bled brake fluid |
 | 7/13/2019 | 13068 | Changed front tire |
+| 8/11/2019 | 13372 | Oil change to synthetic |
+| 8/11/2019 | 13372 | Change chain to D.I.D. 520VX3 |
 
 
 ### Tires
