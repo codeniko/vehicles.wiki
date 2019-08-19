@@ -27,6 +27,13 @@ https://www.amazon.com/6PK-MAZDA-OEM-SKYACTIV-FILTERS/dp/B00C7X5LFM/ref=sr_1_3?i
 https://www.prioritymazdaparts.com/oem-parts/mazda-oil-filter-1wpe14302  
 https://www.mazdaparts.org/mazda-oil-filter-moly-oil.html?utm_source=googlepepla&utm_medium=adwords&id=18283950120&gclid=EAIaIQobChMIyf-YhqKn3wIVAtvACh1rOwSSEAQYASABEgJW9fD_BwE  
 
+### Common Torques
+|   Component  | Torque |
+| :------------ | :----- |
+| Engine oil pan drain plug | 30—41 N·m {3.1—4.1 kgf·m, 23—30 ft·lbf} |
+| Wheel lug nuts | 108―147 N·m (12―14 kgf·m, 80―108 ft·lbf) |
+| ATF Rear Differential drain plug (possibly Gen 1) | 40—53 N·m {4.1—5.4 kgf·m, 30—39 ft·lbf} |
+| Transfer case (front) drain plug (possibly Gen 1) | 40—58 N·m {4.1—5.9 kgf·m, 30—42 ft·lbf} |
 
 ### Tires
 - Stock Toyo A36 (P225/55R19 99V M+S Steel belted radial)
