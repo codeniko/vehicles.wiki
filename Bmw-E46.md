@@ -13,7 +13,8 @@
 - Drain plug 17mm torqued at 25nm/18ftlb
 - Oil filter 36mm torqued at 25nm/18ftlb
 
-- coolant every 4 years
+### Other
+- coolant every 4 years (drain torqued at 25 Nm (18 ft-lb) and about 8.8 US quarts) **REMINDER: Has bleed screw! See service manual**
 - brake fluid every 2 years
 - ATF automatic transmission fluid needs to be professionally done
 - brake pads should have minimum 3mm
