@@ -5,6 +5,7 @@
 | 7/20/2019 | | Wax |
 | 7/26/2019 | | Replaced side blinker markers |
 | 8/7/2019 | 143890 | Engine oil change |
+| 9/15/2019 | 144486 | All brake hoses changed and brake fluid flushed | 
 
 
 ### Engine oil and filter
