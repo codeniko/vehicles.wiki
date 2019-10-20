@@ -37,7 +37,7 @@ https://www.mazdaparts.org/mazda-oil-filter-moly-oil.html?utm_source=googlepepla
 
 ### Tires
 - Stock Toyo A36 (P225/55R19 99V M+S Steel belted radial)
-- Winter wheels P225/65R17, lower than 17" may cause issues and require spacers. Ex: 225/65R17 Bridgestone Blizzak DM-V2 Rims were $121 each, tires $124 each from tire rack.
+- Winter wheels P225/65R17, lower than 17" may cause issues and require spacers. Ex: 225/65R17 Bridgestone Blizzak DM-V2 Rims were $121 each, tires $124 each from tire rack. Tires: Blizzack WS80, Blizzack WS90, or LATITUDE X-ICE XI2
 
 ### Hepa cabin filter
 https://www.boschautoparts.com/en/auto/filters/hepa-cabin-filters?partId=6080C
