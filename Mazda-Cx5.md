@@ -3,7 +3,7 @@
 |   Date    | Mileage | Vendor | Description |
 | :------- | :----- | :----- | :----- |
 | 9/2/2018 | | Tracy, CA | Purchased |
-|  | | Local | 50% Front window tints |
+| 9/18/2018 | | Local | 50% Front window tints |
 | 2/18/2019 | 4978 | Dealer | First service (oil change) |
 | 5/7/2019 | 7855 | Dealer | Replaced upper door trim (scratches on delivery) |
 | 6/16/2019 | | Self | Installed Android Auto |
