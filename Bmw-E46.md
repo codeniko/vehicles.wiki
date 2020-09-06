@@ -2,7 +2,7 @@
 |   Date    | Mileage | Vendor | Description |
 | :------- | :----- | :----- | :----- |
 | 7/22/2015 | 111106 | Philly | Purchased | 
-| 2016 | | Self | Replaced all spark plugs with Bosch Platinum 4s, replaced a faulty coil |
+| 2/2016 | | Self | Replaced all spark plugs with Bosch Platinum 4s, replaced a faulty coil |
 | 6/17/2016 | 121303 | Local | Oil and filter change | 
 | 11/21/2016 | 125702 | Local | Replaced inner+outer tie rods, wheel balance and alignment | 
 | 11/30/2016 | 126773 | Dealer | (Recall) Performed driver+passenger airbag recalls | 
