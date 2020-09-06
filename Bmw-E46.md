@@ -20,11 +20,6 @@
 | 11/12/2019 | 145324 | Local | Replaced coolant expansion tank, cooler thermostat, engine oil line, filler gap gasket  | 
 
 
-| 11/12/2019 | 144486 |  | 
-| 11/12/2019 | 144486 |  | 
-| 11/12/2019 | 144486 |  | 
-
-
 ### Engine oil and filter
 - Oil OEM at 5w30, but for CA go for 5w40. Keep thicker for older engines to avoid burning off more oil which these cars tend to do.
 - Oil filter is OEM Mann HU925/4x. Also replace small o-rings (#11421744001 or Viton https://www.mcmaster.com/9263K696)
