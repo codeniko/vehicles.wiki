@@ -9,6 +9,8 @@
 | 6/16/2019 | | Installed Android Auto |
 | 7/29/2019 | 8737 | Wax |
 | 7/30/2019 | 8741 | Safety recall (PCM software update for rocker arm) |
+| 1/13/2020 | 10474 | Oil change |
+
 
 
 ### Engine oil and filters
