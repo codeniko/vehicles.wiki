@@ -1,15 +1,15 @@
 # Mazda CX5
 
-|   Date    | Mileage | Description |
-| :------- | :----- | :----- |
-| 9/2/2018 | | Purchased |
-|  |  | 50% Front window tints |
-| 2/18/2019 | 4978 | First service (oil change) |
-| 5/7/2019 | 7855 | Replaced upper door trim (scratches on delivery) |
-| 6/16/2019 | | Installed Android Auto |
-| 7/29/2019 | 8737 | Wax |
-| 7/30/2019 | 8741 | Safety recall (PCM software update for rocker arm) |
-| 1/13/2020 | 10474 | Oil change |
+|   Date    | Mileage | Vendor | Description |
+| :------- | :----- | :----- | :----- |
+| 9/2/2018 | | Tracy, CA | Purchased |
+|  | | Local | 50% Front window tints |
+| 2/18/2019 | 4978 | Dealer | First service (oil change) |
+| 5/7/2019 | 7855 | Dealer | Replaced upper door trim (scratches on delivery) |
+| 6/16/2019 | | Self | Installed Android Auto |
+| 7/29/2019 | 8737 | Self | Wax |
+| 7/30/2019 | 8741 | Dealer | Safety recall (PCM software update for rocker arm) |
+| 1/13/2020 | 10474 | Local | Oil change |
 
 
 
