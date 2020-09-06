@@ -10,6 +10,7 @@
 | 6/14/2017 | 131813 | Dealer | (Warranty) Replaced defective secondary air mass meter | 
 | 10/25/2017 | 134703 | Local | Replaced front swaybar end link | 
 | 3/21/2018 | 137145 | Local | Oil and filter change, replaced 2 front lower control arms, replaced rear bushing set (warranty from prior work) | 
+| 10/20/2018 | 141487 | Local | Oil and filter change, replace A/C belt+tensioner, replace main drive belt+tensioner, replace idler pulley, replace air intake hose | 
 | 4/19/2019 | 142121 | Local | Wheel alignment | 
 | 4/22/2019 | 142147 | Local | Replaced upper radiator hose |
 | 7/8/2019 | | Self | Replaced battery (Duralast gold H8 DLG) |
