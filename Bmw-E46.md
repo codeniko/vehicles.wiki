@@ -1,12 +1,28 @@
 # BMW E46
-|   Date    | Mileage | Description |
-| :------- | :----- | :----- |
-| 2016 | | Replaced all spark plugs with Bosch Platinum 4s, replaced a faulty coil |
-| 7/8/2019 | | Replaced battery (Duralast gold H8 DLG) |
-| 7/20/2019 | | Wax |
-| 7/26/2019 | | Replaced side blinker markers |
-| 8/7/2019 | 143890 | Engine oil change |
-| 9/15/2019 | 144486 | All brake hoses changed and brake fluid flushed (Dorman H620108, Dorman H380538) | 
+|   Date    | Mileage | Vendor | Description |
+| :------- | :----- | :----- | :----- |
+| 7/22/2015 | 111106 | Philly | Purchased | 
+| 2016 | | Self | Replaced all spark plugs with Bosch Platinum 4s, replaced a faulty coil |
+| 6/17/2016 | 121303 | Local | Oil and filter change | 
+| 11/21/2016 | 125702 | Local | Replaced inner+outer tie rods, wheel balance and alignment | 
+| 11/30/2016 | 126773 | Dealer | (Recall) Performed driver+passenger airbag recalls | 
+| 12/6/2016 | 126954 | Local | Oil and filter change, replaced two lower control arm rear bushings (front suspension) |
+| 6/14/2017 | 131813 | Dealer | (Warranty) Replaced defective secondary air mass meter | 
+| 10/25/2017 | 134703 | Local | Replaced front swaybar end link | 
+| 3/21/2018 | 137145 | Local | Oil and filter change, replaced 2 front lower control arms, replaced rear bushing set (warranty from prior work) | 
+| 4/19/2019 | 142121 | Local | Wheel alignment | 
+| 4/22/2019 | 142147 | Local | Replaced upper radiator hose |
+| 7/8/2019 | | Self | Replaced battery (Duralast gold H8 DLG) |
+| 7/20/2019 | | Self | Wax |
+| 7/26/2019 | | Self | Replaced side blinker markers |
+| 8/7/2019 | 143890 | Self | Oil and filter change, replaced oil filter O-rings |
+| 9/15/2019 | 144486 | Self | All brake hoses changed and brake fluid flushed (Dorman H620108, Dorman H380538) | 
+| 11/12/2019 | 145324 | Local | Replaced coolant expansion tank, cooler thermostat, engine oil line, filler gap gasket  | 
+
+
+| 11/12/2019 | 144486 |  | 
+| 11/12/2019 | 144486 |  | 
+| 11/12/2019 | 144486 |  | 
 
 
 ### Engine oil and filter
