@@ -20,6 +20,8 @@
 | 9/15/2019 | 144486 | Self | All brake hoses changed and brake fluid flushed (Dorman H620108, Dorman H380538) | 
 | 11/12/2019 | 145324 | Local | Replaced coolant expansion tank, cooler thermostat, engine oil line, filler gap gasket  | 
 | 8/29/2020 | 146802 | Local | New alternator  | 
+| 1/18/2021 | 147213 | Self | Oil and filter change |
+
 
 
 ### Engine oil and filter
