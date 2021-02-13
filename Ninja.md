@@ -43,6 +43,7 @@
 - Bolt size table - http://www.kawasakininja300.com/forum/13-ninja-300-service-maintenance/19737-nut-bolt-size-table.html
 
 ### Engine oils and oil filters
+- Mobil 1 Racing 4T 10W-40
 - AC Delco: PF2135 
 - AMSOIL: EAOM103 
 - Carquest: 85358 
@@ -54,3 +55,8 @@
 - SuperTech: ST7317 
 - Mobil 1: M1-110 
 - Bosch: 3300 
+
+#### Specs
+- Oil 10W-40
+- Oil capacity: 2.3 US qt when oil filter removed, 2.5 US qt when engine completely dry (Check 2 to 3 mins after idling/running)
+- Engine oil drain bolt Torque: 19.6nm, 14.5 ft/lb
