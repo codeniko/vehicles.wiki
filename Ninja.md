@@ -19,6 +19,7 @@
 | 7/13/2019 | 13068 | Changed front tire |
 | 8/11/2019 | 13372 | Oil change to synthetic |
 | 8/11/2019 | 13372 | Change chain to D.I.D. 520VX3 |
+| 2/11/2021 | 16620 | Changed oil and air filter |
 
 
 ### Tires
