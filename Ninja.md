@@ -20,6 +20,7 @@
 | 8/11/2019 | 13372 | Oil change to synthetic |
 | 8/11/2019 | 13372 | Change chain to D.I.D. 520VX3 |
 | 2/11/2021 | 16620 | Changed oil and air filter |
+| 2/20/2021 | 16623 | Replaced low+high beam lightbulbs (h7)  |
 
 
 ### Tires
