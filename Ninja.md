@@ -26,7 +26,7 @@
 
 ### Tires
 - Michelin Pilot Street Radial Tire sizes 
-  - 110/70/17 front and 140/70/17 rear
+  - 110/70/17 front and 140/70/17 rear (currently 150/70/17)
   - 29-30psi front and 33-34psi rear
 ### Chain and sprockets
 - Stock sprockets are 14T & 42T. Stock chain has 520 pitch (keep pitch) with 106 link count. A 106 or 108 link count is appropriate, 106 for about a 14/43 and less (42, 41, 40) and for 15/42 or less... 108 links if your rear sprocket is larger than 42.
