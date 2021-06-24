@@ -10,6 +10,9 @@
 | 7/29/2019 | 8737 | Self | Wax |
 | 7/30/2019 | 8741 | Dealer | Safety recall (PCM software update for rocker arm) |
 | 1/13/2020 | 10474 | Local | Oil change |
+| 11/30/2020 | 12534 | Local | Oil change |
+| 2/16/2021 | 14512 | Local | Install trailer hitch + wire harness |
+| 6/19/2021 | 19174 | Self | Oil change |
 
 
 
@@ -32,7 +35,7 @@ https://www.mazdaparts.org/mazda-oil-filter-moly-oil.html?utm_source=googlepepla
 ### Common Torques
 |   Component  | Torque |
 | :------------ | :----- |
-| Engine oil pan drain plug | 30—41 N·m {3.1—4.1 kgf·m, 23—30 ft·lbf} |
+| Engine oil pan drain plug (17mm) | 30—41 N·m {3.1—4.1 kgf·m, 23—30 ft·lbf} |
 | Wheel lug nuts | 108―147 N·m (12―14 kgf·m, 80―108 ft·lbf) |
 | ATF Rear Differential drain plug (possibly Gen 1) | 40—53 N·m {4.1—5.4 kgf·m, 30—39 ft·lbf} |
 | Transfer case (front) drain plug (possibly Gen 1) | 40—58 N·m {4.1—5.9 kgf·m, 30—42 ft·lbf} |
