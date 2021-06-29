@@ -65,8 +65,10 @@
 - Engine oil drain bolt Torque: 19.6nm, 14.5 ft/lb
 
 ### Replacing tires
+When putting on new tire, align white dot on tire to valve stem (it's lightest part of the tire) and ensure arrows on rim and tire match direction.
+
 #### Rear tire 
-- Things needed: Weights for balancing, Valve stem tool, soapy water spray, tire pressure guage
+- Things needed: Weights for balancing, Valve stem tool, soapy water spray, tire pressure guage, tire irons, rim protectors
 - Nut is 24mm and 17mm, torque is 72 ft/lb
 #### Front tire
 - Take out front brake caliper bolts (12mm) and dangle caliper out of the way
