@@ -63,3 +63,11 @@
 - Oil 10W-40
 - Oil capacity: 2.3 US qt when oil filter removed, 2.5 US qt when engine completely dry (Check 2 to 3 mins after idling/running)
 - Engine oil drain bolt Torque: 19.6nm, 14.5 ft/lb
+
+### Replacing tires
+#### Rear tire 
+- Things needed: Weights for balancing, Valve stem tool, soapy water spray, tire pressure guage
+- Nut is 24mm and 17mm, torque is 72 ft/lb
+#### Front tire
+- Take out front brake caliper bolts (12mm) and dangle caliper out of the way
+- Torque is 65 ft/lb
