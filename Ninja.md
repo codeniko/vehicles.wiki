@@ -71,6 +71,7 @@ When putting on new tire, align white dot on tire to valve stem (it's lightest p
 #### Rear tire 
 - Things needed: Weights for balancing, Valve stem tool, soapy water spray, tire pressure guage, tire irons, rim protectors
 - Nut is 24mm and 17mm, torque is 72 ft/lb
+- Find nut sizes for rear wheel adjustments
 #### Front tire
 - Take out front brake caliper bolts (12mm) and dangle caliper out of the way
 - Torque is 65 ft/lb
