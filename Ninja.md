@@ -22,6 +22,7 @@
 | 2/11/2021 | 16620 | Changed oil and air filter |
 | 2/20/2021 | 16623 | Replaced low+high beam lightbulbs (h7)  |
 | 3/19/2021 | 16631 | New battery (Yuasa YUAM329BS YTX9-BS) |
+| 6/29/2021 | 17160 | Replaced rear tire (nail) |
 
 
 ### Tires
