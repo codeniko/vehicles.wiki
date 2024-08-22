@@ -1,4 +1,3 @@
-# Ninja
 |   Date    | Mileage | Description |
 | :------- | :----- | :----- |
 | 5/18/2015 | 0 | Purchased from Grand Prix 2360 El Camino Real, Santa Clara, CA 95050 for $5800 total |
