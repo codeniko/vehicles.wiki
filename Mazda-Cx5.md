@@ -1,5 +1,3 @@
-# Mazda CX5
-
 |   Date    | Mileage | Vendor | Description |
 | :------- | :----- | :----- | :----- |
 | 9/2/2018 | | Tracy, CA | Purchased |
