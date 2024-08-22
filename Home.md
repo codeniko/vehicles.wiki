@@ -1,1 +1,1 @@
-Welcome to the vehicles wiki!
+Just some notes
