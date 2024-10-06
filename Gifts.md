@@ -5,7 +5,7 @@
 
 ## Med 200
 * V 8287 103.65 (amazon)
-* V 5653 70.48 (namecheap)
+* V 5653 70.48 (namecheap, carry)
 
 
 ## Low
