@@ -5,7 +5,7 @@
 
 ## Med 200
 * V 8287 143.46
-* V 5653 191.43 (namecheap)
+* V 5653 70.48 (namecheap)
 
 
 ## Low
